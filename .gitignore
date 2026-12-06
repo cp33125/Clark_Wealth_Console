@@ -1,0 +1,9 @@
+# Secrets: Telegram bot token, tablet password
+config.json
+
+# Python / PyInstaller output
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec

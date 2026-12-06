@@ -1,0 +1,17 @@
+{
+  "telegram": {
+    "bot_token": "PASTE-A-NEW-TOKEN-FROM-BOTFATHER",
+    "chat_id": "123456789"
+  },
+  "tablet": {
+    "backend": "fully",
+    "host": "192.168.1.50",
+    "fully_port": 2323,
+    "fully_password": "your-fully-remote-admin-password",
+    "adb_port": 5555,
+    "adb_path": "adb",
+    "start_url": "",
+    "watchdog_interval_seconds": 60,
+    "low_battery_percent": 20
+  }
+}
